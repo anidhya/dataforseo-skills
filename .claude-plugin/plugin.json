@@ -1,0 +1,22 @@
+{
+  "name": "dataforseo-skills",
+  "description": "DataForSEO MCP wrapper — SERP, keywords, backlinks, SEO labs, OnPage, domain analytics, AI visibility, and content analysis via 80+ tools.",
+  "version": "0.1.0",
+  "author": {
+    "name": "anidhya"
+  },
+  "homepage": "https://github.com/anidhya/dataforseo-skills",
+  "repository": "https://github.com/anidhya/dataforseo-skills",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "dataforseo",
+    "mcp",
+    "serp",
+    "backlinks",
+    "keywords",
+    "domain-analytics",
+    "claude",
+    "claude-code"
+  ]
+}
